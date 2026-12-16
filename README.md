@@ -25,9 +25,6 @@ I'm interested in building reliable data pipelines, analytical tools and practic
 - Designed supporting object-oriented C++ classes.
 - Contributed to CLI development, testing and collaborative development through GitHub.
 
-### NBA Player Analytics — R Package
-- Developed an R package for analysing NBA player statistics and selecting players based on user-defined criteria.
-
 ## Areas of Interest
 
 Data pipelines · ETL · Database systems · Applied machine learning · LLM applications · Internal analytical tools
